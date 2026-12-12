@@ -10,4 +10,4 @@ student={"name":"varun","age":25,"marks":90}
 if "name" in student:
     print("name key is present")
 else:
-    print("name key is not present")
+    print("name key is not present")    
