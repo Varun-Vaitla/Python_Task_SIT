@@ -1,0 +1,10 @@
+import mathOperation
+a,b=int(input("Enter 1st numbers:")),int(input("Enter 2nd number: "))
+sub=mathOperation.sub(a,b)
+add=mathOperation.add(a,b)
+mul=mathOperation.mul(a,b)
+dev=mathOperation.dev(a,b)
+print("sum: ",sub)
+print("add: ",add)
+print("mul: ",mul)
+print("dev: ",dev)
