@@ -7,7 +7,7 @@ computer = random.choice(["rock", "paper", "scissors"])
 print("Computer choice:", computer)
 
 if user not in ["rock", "paper", "scissors"]:
-    print("Invalid choice")
+    print("Invalid_choice")
 
 elif user == computer:
     print("Match Draw")
