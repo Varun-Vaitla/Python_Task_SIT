@@ -13,7 +13,7 @@ else:
     print("withdrawal successful...")
     print("Available Balance: ",bank_balance)
 finally:
-    print("Thanks for visiting our ATM")
+    print("Thanks for visiting our ATM.....")
 
 
 
